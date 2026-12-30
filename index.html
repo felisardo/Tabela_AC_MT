@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Auditorias AC e Matriz de Risco</title>
+    <title>Matriz de Risco e Controle</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -20,7 +20,7 @@
     <div class="max-w-7xl mx-auto">
         <header class="mb-8 flex items-center justify-between">
             <div>
-                <h1 class="text-2xl font-bold text-slate-800">Auditorias AC e Matriz de Risco</h1>
+                <h1 class="text-2xl font-bold text-slate-800">Matriz de Riscos e Procedimentos</h1>
                 <p class="text-slate-500 text-sm mt-1">Visualização limpa e categorizada de prioridades e controles de tráfego.</p>
             </div>
             <div class="hidden sm:flex gap-2 text-xs font-medium text-slate-500">
@@ -55,8 +55,8 @@
 
     <script>
         const tableData = [
-            { item: "ROF 9.1.2", prio: 10, ct: true, ctp: true, det: "Circulação de dois trens no mesmo bloco", risco: "Colisão de trens", grupo: ["AC", "MTM"] },
-            { item: "ROF 9.1.14", prio: 10, ct: true, ctp: true, det: "Emergência em Linha adjascente", risco: "Esbarro de trens", grupo: ["AC", "MTM"] },
+            { item: "ROF 4.1.2", prio: 10, ct: true, ctp: true, det: "Manter o trecho bloqueado em condição de restrições e interdições na via", risco: "Colisão de trens, Atropelamento", grupo: ["AC", "MTM"] },
+            { item: "MOF 16.1", prio: 10, ct: true, ctp: true, det: "Passagem de Serviço de Controladores de Tráfego do CCO", risco: "Descumprimento de licença, quebra de chave, colisão de trens, descarrilamento, atropelamento", grupo: ["AC", "MTM"] },
             { item: "ROF 9.1.19", prio: 10, ct: true, ctp: true, det: "Transferência para controle local (manobra)", risco: "Avanço de sinal, quebra de chave, colisão de trens", grupo: ["AC", "MTM"] },
             { item: "ROF 9.1.16", prio: 10, ct: true, ctp: true, det: "Circulação em suspeita de fratura de trilho, ocupação momentânia e forte impacto", risco: "Descarrilamento", grupo: ["AC", "MTM"] },
             { item: "ROF 9.6.13.3", prio: 10, ct: true, ctp: true, det: "Painel Isolado", risco: "Descumprimento de licença, quebra de chave, colisão de trens, descarrilamento", grupo: ["AC", "MTM"] },
@@ -75,7 +75,7 @@
             { item: "MOF 6.2", prio: 8, ct: true, ctp: true, det: "Circulação de trens em modo Degradado", risco: "Descumprimento de licença, quebra de chave, colisão de trens, descarrilamento", grupo: ["AC"] },
             { item: "POP-CCO-0234 6.2.6", prio: 8, ct: false, ctp: true, det: "Licenciamento no Terminal Andaime", risco: "Colisão de trens, quebra de chave", grupo: ["AC"] },
             
-            { item: "PG-GNO-0005", prio: 7, ct: true, ctp: true, det: "Pesagem de trens e alívio de carega", risco: "Descarrilamento", grupo: ["AC"] },
+            { item: "PG-GNO-0005", prio: 7, ct: true, ctp: true, det: "Pesagem de trens e alívio de carga", risco: "Descarrilamento", grupo: ["AC"] },
             { item: "POP-GNO-0020 6.2.16", prio: 7, ct: false, ctp: true, det: "Concessão de Intervalos no Brisamar", risco: "Atropelamento, colisão de trens, quebra de chave, descarrilamento", grupo: ["AC"] },
             { item: "POP-GNO-0020 6.3.6", prio: 7, ct: false, ctp: true, det: "Licenciamento Gerdau", risco: "Colisão de trens, quebra de chave", grupo: ["AC"] },
             { item: "POP-PCE 0250 6.4", prio: 7, ct: true, ctp: true, det: "-", risco: "-", grupo: ["AC"] },
